@@ -1,14 +1,25 @@
 /* height * ratioHeight / ratioWidth */
-/* Aspect Ratio:  */
+/* Aspect Ratio: 2/3 */
+/* var(--flag-height) * (3 / 2) */
+
+/* circle is 3/5 size of flag */
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  background-color: black;
 }
 
 :root {
   --white: #fff;
   --red: #bc022c;
   --flag-height: 200px;
+}
+
+.flag {
+  height: var(--flag-height);
+  width: calc(var(--flag-height) * 3 / 2);
+  background: var(--white);
+  margin: 4rem auto;
 }
