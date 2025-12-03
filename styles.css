@@ -1,0 +1,14 @@
+/* height * ratioHeight / ratioWidth */
+/* Aspect Ratio:  */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --white: #fff;
+  --red: #bc022c;
+  --flag-height: 200px;
+}
