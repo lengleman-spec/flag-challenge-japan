@@ -22,10 +22,15 @@
   width: calc(var(--flag-height) * 3 / 2);
   background: var(--white);
   margin: 4rem auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .circle {
   background: var(--red);
+  /* Both height and width are the same because we are making a square that can then be rounded using border-radius. */
   height: calc(var(--flag-height) * 3 / 5);
   width: calc(var(--flag-height) * 3 / 5);
+  border-radius: 50%;
 }
