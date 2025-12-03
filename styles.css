@@ -23,3 +23,9 @@
   background: var(--white);
   margin: 4rem auto;
 }
+
+.circle {
+  background: var(--red);
+  height: calc(var(--flag-height) * 3 / 5);
+  width: calc(var(--flag-height) * 3 / 5);
+}
